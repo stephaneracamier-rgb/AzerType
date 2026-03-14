@@ -7,7 +7,7 @@ if (motUtilisateur === listeMots[0]) {
     score++
 }
 
-console.log(score)
+console.log(score);
 
 motUtilisateur = prompt("Entrez le mot : " + listeMots[1])
 
@@ -16,7 +16,7 @@ if (motUtilisateur === listeMots[1]) {
 }
 
 
-console.log(score)
+console.log(score);
 
 motUtilisateur = prompt("Entrez le mot : " + listeMots[2])
 
@@ -24,4 +24,4 @@ if (motUtilisateur === listeMots[2]) {
     score++
 }
 
-console.log(score)
+console.log(score);
